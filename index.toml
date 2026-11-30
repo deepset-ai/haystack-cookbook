@@ -406,3 +406,9 @@ title = "Building a Cost-Aware Agent with Hooks"
 notebook = "cost_aware_agent.ipynb"
 new = true
 topics = ["Agents"]
+
+[[cookbook]]
+title = "Multivector Retrieval and Reranking with Haystack"
+notebook = "multivector.ipynb"
+new = true
+topics = ["Advanced Retrieval"]
